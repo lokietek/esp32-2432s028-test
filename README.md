@@ -16,6 +16,18 @@ firmware from Releases.
 Status: hardware-verified on 2026-12-23 on the micro-USB + USB-C
 (ST7789) variant.
 
+## Zdjęcia / Photos
+
+Tył płytki — widać oba porty USB (micro-USB i USB-C) /
+Back of the board — note both USB ports (micro-USB and USB-C):
+
+![Tył płytki ESP32-2432S028](images/01-board-back.jpg)
+
+Działający test: dotyk, microSD, przycisk BOOT i dioda RGB /
+The test running: touch, microSD, BOOT button and RGB LED:
+
+![Ekran testu ESP32-2432S028](images/02-test-screen.jpg)
+
 ## Który plik wgrać? Dwa warianty pod tą samą nazwą
 
 Pod nazwą ESP32-2432S028 sprzedawane są dwa warianty różniące się
