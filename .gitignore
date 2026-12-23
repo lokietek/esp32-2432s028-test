@@ -1,0 +1,5 @@
+build/
+build-ili9341/
+build-st7789/
+*.elf
+*.map
