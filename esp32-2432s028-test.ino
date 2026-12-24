@@ -1,3 +1,6 @@
+// Kod powstal przy pomocy AI (Muse); testy na sprzecie i decyzje
+// projektowe: FlyLokietek.
+//
 // Test plytki ESP32-2432S028 (Cheap Yellow Display, CYD).
 // Sprawdza: wyswietlacz 240x320, dotyk XPT2046, diode RGB, czujnik
 // swiatla (LDR), karte microSD, przycisk BOOT i wyjscie glosnika.

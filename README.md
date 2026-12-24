@@ -126,6 +126,12 @@ Wariant ST7789 (2× USB): dodatkowo
 
 FlyLokietek — paramotoholik 🪂
 
+Kod powstał przy pomocy AI (Muse); testy na sprzęcie i decyzje
+projektowe: FlyLokietek.
+
+Code created with the help of AI (Muse); hardware testing and design
+decisions: FlyLokietek.
+
 ## Licencja / License
 
 MIT — zobacz plik [`LICENSE`](LICENSE).
